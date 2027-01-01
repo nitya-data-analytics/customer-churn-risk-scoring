@@ -1,0 +1,17 @@
+# Data and model artifacts
+data/*.csv
+!data/.gitkeep
+*.joblib
+*.pkl
+
+# Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Notebook noise
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
