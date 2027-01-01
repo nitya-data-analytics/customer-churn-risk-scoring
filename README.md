@@ -65,9 +65,6 @@ Interpretation notes:
 
 ROC curve and feature importance plots are produced by the modelling notebook into `outputs/`:
 
-| ROC curve | Top churn drivers |
-| --- | --- |
-| ![ROC curve](outputs/roc_curve.png) | ![Feature importance](outputs/feature_importance.png) |
 
 ## Key findings
 
